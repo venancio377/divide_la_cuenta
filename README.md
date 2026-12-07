@@ -45,6 +45,13 @@ flutter test
 flutter run
 ```
 
+## Capturas de la app funcionando
+
+Capturas tomadas en el celular con la app corriendo:
+
+<img src="capturas/app/app_1.jpg" alt="Platillos agregados con el total y la propina" width="240">
+<img src="capturas/app/app_2.jpg" alt="Pantalla inicial vacía" width="240">
+
 ## Pruebas con TDD, ronda por ronda
 
 En cada ronda primero escribí la prueba y la corrí sin el código (rojo, porque todavía no existe). Después metí el código de la ronda y la volví a correr (verde).
